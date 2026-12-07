@@ -3,7 +3,7 @@
 Dunkle, kartenbasierte Lovelace-Karte für die Home-Assistant-Integration [Tariffy](https://github.com/weskona/tariffy).
 Sie zeigt Verträge übersichtlich: was Aufmerksamkeit braucht zuerst, Details erst auf Tipp.
 
-Die Karte liest die Daten über den Websocket-Befehl `tariffy/subscribe` und ändert nichts an Tariffy. Sie ist rein lesend.
+Die Karte liest die Daten über den Websocket-Befehl `tariffy/subscribe` und kann (als Administrator) Verträge über die Dialoge von Tariffy anlegen und ändern.
 Tariffy muss installiert und eingerichtet sein.
 
 ## Funktionen
@@ -40,7 +40,11 @@ Tariffy muss installiert und eingerichtet sein.
 
 1. `dist/tariffy-glow.js` nach `/config/www/tariffy-glow/` kopieren.
 2. **Einstellungen → Dashboards → ⋮ → Ressourcen** → Eintrag hinzufügen (Typ **JavaScript-Modul**):
-   `/local/tariffy-glow/tariffy-glow.js?v=27`
+   `/local/tariffy-glow/tariffy-glow.js?v=28`
+
+## Lizenz
+
+MIT, siehe `LICENSE`. Die Schrift Outfit steht unter der SIL Open Font License (`dist/OFL-Outfit.txt`). Änderungen: `CHANGELOG.md`.
 
 ## Konfiguration
 
