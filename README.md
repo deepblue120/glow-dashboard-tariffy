@@ -40,7 +40,7 @@ Tariffy muss installiert und eingerichtet sein.
 
 1. `dist/tariffy-glow.js` nach `/config/www/tariffy-glow/` kopieren.
 2. **Einstellungen → Dashboards → ⋮ → Ressourcen** → Eintrag hinzufügen (Typ **JavaScript-Modul**):
-   `/local/tariffy-glow/tariffy-glow.js?v=28`
+   `/local/tariffy-glow/tariffy-glow.js?v=29`
 
 ## Lizenz
 
@@ -50,6 +50,7 @@ MIT, siehe `LICENSE`. Die Schrift Outfit steht unter der SIL Open Font License (
 
 ```yaml
 type: custom:tariffy-glow
+# theme: auto   # auto | light | dark (Standard: auto, folgt Home Assistant)
 # title: Tariffy       # optional
 # language: en           # de oder en, sonst die Sprache von Home Assistant
 # show_loans: false    # Kredite und Leasing ausblenden
